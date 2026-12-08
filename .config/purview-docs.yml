@@ -32,7 +32,7 @@ avoidWhen: >-
   and the boxing cost does not apply to reference types.
 repository: purview-dev/unions
 category: source-generation
-status: preview
+status: stable
 order: 25
 docs:
   source: github-path
